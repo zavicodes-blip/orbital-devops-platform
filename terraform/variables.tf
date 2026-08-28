@@ -9,3 +9,9 @@ variable "location" {
   type        = string
   default     = "West US 2"
 }
+
+variable "subscription_id" {
+  description = "Azure subscription ID"
+  type        = string
+  sensitive   = true
+}
